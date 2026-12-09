@@ -6,16 +6,16 @@ rejected. Character counts are exact (Python `len`, em-dash counts as 1).
 
 ## Final (chosen)
 
-- **V2 — 92 chars:** I bought noise-cancelling headphones so I could ignore my responsibilities in high fidelity.
-  - Double meaning: "in high fidelity" — premium audio quality, and faithfully/thoroughly ignoring.
-  - Why it won: the twist lands in the last two words, the object is modern and specific, every word pulls toward the payoff.
+- **V1 (reversal) — 90 chars — FINAL (promoted by R3 jury):** I outsourced my workouts to my smartwatch — it closes the rings now; I just watch it work.
+  - Callback: "watch it work" — watching the watch work.
+  - Why it won: the reversal (the smartwatch does the workout, I just watch) lands in one beat; V2 scored 71% total with K2 62% as the bottleneck and lost pairwise to V1 (-2) and V10 (-1).
 
 ## All candidates
 
 - **V1 (reversal) — 90 chars:** I outsourced my workouts to my smartwatch — it closes the rings now; I just watch it work.
-  - Callback: "watch it work" — watching the watch work.
-- **V2 — 92 chars:** I bought noise-cancelling headphones so I could ignore my responsibilities in high fidelity.
-  - Double meaning: "in high fidelity" (see above). **FINAL.**
+  - Callback: "watch it work" — watching the watch work. **FINAL (promoted by R3 jury).**
+- **V2 — 92 chars (former final, demoted by R3 jury):** I bought noise-cancelling headphones so I could ignore my responsibilities in high fidelity.
+  - Double meaning: "in high fidelity" (see above). Scored 71% total, K2 62% bottleneck; lost pairwise to V1 (-2) and V10 (-1).
 - **V3 (luar stok) — 112 chars:** My motivation is currently out of stock, and the restock date is 'soon', which I have decided to take literally.
   - Callback: taking the scare quotes around 'soon' literally.
 - **V4 — 100 chars:** I finally cleaned my room by renaming the mess 'storage' — now I'm not lazy, I'm just well-archived.

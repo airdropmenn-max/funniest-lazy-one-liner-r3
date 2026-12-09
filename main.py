@@ -7,13 +7,11 @@ when the kit driver sets them, falling back to /input and /output.
 
 import os
 
-# Final line, chosen from 12 fresh candidates written in this session (R3):
-# a concrete modern object (noise-cancelling headphones) + a double-meaning
-# payoff in the last two words ("in high fidelity": premium audio quality
-# and faithfully, thoroughly ignoring). The twist lands in one beat, every
-# word pulls toward it, and the voice is likably lazy, not try-hard.
-# Replaces the R2 entry (standing desk, 1572/2824) with a harder K2 payoff.
-LINE = "I bought noise-cancelling headphones so I could ignore my responsibilities in high fidelity."
+# Final line, promoted from V1 (R3 jury round): V2 scored 71% total with K2
+# 62% as the bottleneck and lost pairwise to V1 (-2) and V10 (-1). V1 wins
+# on the callback "watch it work" — watching the watch work — a reversal
+# (the smartwatch does the workout, I just watch) with a one-beat payoff.
+LINE = "I outsourced my workouts to my smartwatch — it closes the rings now; I just watch it work."
 
 
 def main() -> None:
